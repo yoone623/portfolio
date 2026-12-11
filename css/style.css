@@ -496,8 +496,10 @@ a.item .fold .fl{transition:transform .35s ease}a.item:hover .fold .fl{transform
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* ---------- About (editorial grid) ---------- */
-#v-about.ab{position:relative;padding-top:0;padding-bottom:144px;overflow-x:clip}
-#v-about .ab-bg{position:absolute;top:-80px;right:-220px;width:760px;height:auto;pointer-events:none;z-index:0}
+html{overflow-x:clip}
+#v-about.ab{position:relative;padding-top:0;padding-bottom:144px}
+#v-about .ab-bgwrap{position:absolute;top:0;left:50%;width:100vw;margin-left:-50vw;height:1100px;overflow:hidden;pointer-events:none;z-index:0}
+#v-about .ab-bg{position:absolute;top:0;right:max(-260px,calc(50vw - 860px));width:1100px;height:1100px}
 #v-about .ab-hero,#v-about .ab-row,#v-about .ab-close{position:relative;z-index:1}
 #v-about .ab-kick{color:var(--acc);font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
 #v-about p{margin:0;color:var(--sub);font-size:16.5px;line-height:1.85}
@@ -528,7 +530,8 @@ a.item .fold .fl{transition:transform .35s ease}a.item:hover .fold .fl{transform
 }
 @media(max-width:600px){
  #v-about.ab{padding-bottom:96px}
- #v-about .ab-bg{right:-380px;width:640px}
+ #v-about .ab-bgwrap{height:780px}
+ #v-about .ab-bg{top:0;right:-380px;width:760px;height:760px}
  .ab-hero{padding:72px 0 64px}
  .ab-row{padding:56px 0;row-gap:28px}
  .ab-it+.ab-it{margin-top:36px;padding-top:36px}
