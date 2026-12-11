@@ -495,29 +495,44 @@ a.item .fold .fl{transition:transform .35s ease}a.item:hover .fold .fl{transform
 .item.ax .bt{padding-top:14px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* ---------- About (plain single column) ---------- */
-#v-about.ab{position:relative;padding-top:0;padding-bottom:140px}
-.ab-bg{position:absolute;top:-60px;right:-200px;width:760px;height:auto;pointer-events:none;z-index:0}
-.ab-blk{position:relative;z-index:1;max-width:680px;padding:104px 0}
-.ab-blk+.ab-blk{border-top:1px solid var(--line)}
-.ab-top{padding-top:112px}
-.ab-kick{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
-#v-about h1{font-size:clamp(30px,4.6vw,42px);line-height:1.25;letter-spacing:-.025em}
-#v-about h2{font-size:clamp(22px,3vw,28px);line-height:1.4;margin:0 0 48px}
-#v-about p{color:var(--sub);font-size:16.5px;line-height:1.85;margin:0}
-#v-about p+p{margin-top:20px}
-#v-about .ab-lead{color:var(--ink);font-size:18px;font-weight:500;line-height:1.7;margin:24px 0 28px}
-.ab-list>div+div{margin-top:64px}
-.ab-list h3{font-size:18px;line-height:1.55;margin:0 0 14px;color:var(--ink)}
-.ab-end{padding-bottom:0}
-#v-about .ab-quote{color:var(--ink);font-size:clamp(21px,2.8vw,26px);font-weight:700;line-height:1.5;letter-spacing:-.02em;margin-bottom:24px}
-@media(max-width:760px){
- #v-about.ab{padding-bottom:96px;overflow:hidden}
- .ab-bg{right:-360px;width:640px}
- .ab-blk{padding:72px 0}
- .ab-top{padding-top:72px}
- .ab-end{padding-bottom:0}
- #v-about h2{margin-bottom:36px}
- .ab-list>div+div{margin-top:48px}
+/* ---------- About (editorial grid) ---------- */
+#v-about.ab{position:relative;padding-top:0;padding-bottom:144px;overflow-x:clip}
+#v-about .ab-bg{position:absolute;top:-80px;right:-220px;width:760px;height:auto;pointer-events:none;z-index:0}
+#v-about .ab-hero,#v-about .ab-row,#v-about .ab-close{position:relative;z-index:1}
+#v-about .ab-kick{color:var(--acc);font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
+#v-about p{margin:0;color:var(--sub);font-size:16.5px;line-height:1.85}
+#v-about p+p{margin-top:18px}
+/* hero */
+.ab-hero{padding:128px 0 112px;max-width:760px}
+#v-about .ab-hero h1{font-size:clamp(34px,5vw,54px);line-height:1.18;letter-spacing:-.035em;font-weight:700}
+#v-about .ab-lead{color:var(--ink);font-size:clamp(18px,2vw,21px);line-height:1.6;font-weight:500;letter-spacing:-.01em;margin-top:28px}
+#v-about .ab-intro{max-width:620px;margin-top:20px}
+/* rows */
+.ab-row{display:grid;grid-template-columns:280px minmax(0,1fr);column-gap:80px;padding:96px 0;border-top:1px solid var(--line)}
+.ab-side{align-self:start;position:sticky;top:104px}
+#v-about .ab-side h2{font-size:24px;line-height:1.45;letter-spacing:-.02em;margin:0;font-weight:700}
+.ab-body{max-width:600px}
+.ab-it+.ab-it{margin-top:44px;padding-top:44px;border-top:1px solid var(--line)}
+#v-about .ab-it h3{font-size:19px;line-height:1.55;letter-spacing:-.015em;font-weight:600;color:var(--ink);margin:0 0 14px}
+/* closing */
+.ab-close{position:relative;padding-top:120px;margin-left:360px;max-width:600px}
+.ab-close::before{content:"";display:block;width:32px;height:2px;background:var(--acc);margin-bottom:32px}
+#v-about .ab-quote{color:var(--ink);font-size:clamp(24px,3vw,32px);line-height:1.45;font-weight:700;letter-spacing:-.025em;margin-bottom:24px;text-wrap:balance}
+.ab-close .ab-intro{margin-top:0}
+.ab-close::after{content:"";position:absolute;top:0;left:-360px;right:0;border-top:1px solid var(--line)}
+@media(max-width:900px){
+ .ab-row{grid-template-columns:minmax(0,1fr);row-gap:36px;padding:72px 0}
+ .ab-side{position:static}
+ .ab-close{margin-left:0;padding-top:88px}
+ .ab-close::after{left:0}
+}
+@media(max-width:600px){
+ #v-about.ab{padding-bottom:96px}
+ #v-about .ab-bg{right:-380px;width:640px}
+ .ab-hero{padding:72px 0 64px}
+ .ab-row{padding:56px 0;row-gap:28px}
+ .ab-it+.ab-it{margin-top:36px;padding-top:36px}
+ #v-about .ab-it h3{font-size:18px}
  #v-about p{font-size:16px}
+ .ab-close{padding-top:64px}
 }
