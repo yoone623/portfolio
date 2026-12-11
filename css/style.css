@@ -495,43 +495,26 @@ a.item .fold .fl{transition:transform .35s ease}a.item:hover .fold .fl{transform
 .item.ax .bt{padding-top:14px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* ---------- About (quiet background graphics, boxless) ---------- */
-#v-about.ab{position:relative;padding-top:0;padding-bottom:160px;max-width:1040px}
-.ab-bg{position:absolute;pointer-events:none;z-index:0}
-.ab-bg-hero{top:-40px;right:-160px;width:min(820px,90vw);height:auto}
-.ab-drift{transform-origin:520px 300px;animation:abSpin 120s linear infinite}
-@keyframes abSpin{to{transform:rotate(360deg)}}
-.ab-hero,.ab-sec>*:not(.ab-bg),.ab-item>*:not(.ab-bg){position:relative;z-index:1}
-.ab-kick{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
-.ab-lead{color:var(--sub);font-size:18px;line-height:1.75;margin:20px 0 0;max-width:560px}
-.ab-hero{padding:160px 0 40px;max-width:560px}
-.ab-hero h1{font-size:clamp(34px,5.4vw,52px);line-height:1.22;letter-spacing:-.03em}
-.ab-sec{position:relative;padding:160px 0 0}
-.ab-head{max-width:760px;margin-bottom:56px}
-.ab-head h2{font-size:clamp(26px,3.6vw,36px);line-height:1.35;margin:0}
-.ab-phil{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:80px}
-.ab-phil li{position:relative;padding:44px 0 48px;border-top:1px solid var(--line)}
-.ab-phil .ab-no{position:absolute;left:-6px;top:6px;font-size:96px;font-weight:800;line-height:1;letter-spacing:-.05em;color:rgba(11,87,208,.05);z-index:0;user-select:none}
-.ab-phil p{position:relative;z-index:1;margin:22px 0 0 28px;font-size:18px;line-height:1.7;font-weight:500;color:var(--ink)}
-.ab-appr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:88px}
-.ab-item{position:relative;padding-top:24px}
-.ab-bg-item{top:-50px;left:-40px;width:200px;height:200px}
-.ab-item h3{font-size:21px;margin:0 0 14px}
-.ab-item p{color:var(--sub);font-size:16.5px;line-height:1.8;margin:0}
-.ab-close{text-align:center;padding-top:200px}
-.ab-close .ab-lead{margin:28px auto 0}
-.ab-bg-wave{left:0;right:0;bottom:-90px;width:100%;height:200px}
-.ab-quote{font-size:clamp(24px,3.6vw,38px);line-height:1.45;font-weight:700;letter-spacing:-.025em;margin:0 auto;max-width:720px;text-wrap:balance;color:var(--ink)}
+/* ---------- About (plain single column) ---------- */
+#v-about.ab{position:relative;padding-top:0;padding-bottom:120px;max-width:760px}
+.ab-bg{position:absolute;top:-40px;right:-260px;width:820px;height:auto;pointer-events:none;z-index:0}
+.ab-blk{position:relative;z-index:1;padding-top:88px;max-width:680px}
+.ab-blk+.ab-blk{margin-top:88px;border-top:1px solid var(--line)}
+.ab-top{padding-top:100px}
+.ab-kick{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+#v-about h1{font-size:clamp(30px,4.6vw,42px);line-height:1.25;letter-spacing:-.025em}
+#v-about h2{font-size:clamp(22px,3vw,28px);line-height:1.4;margin:0 0 28px}
+#v-about p{color:var(--sub);font-size:16.5px;line-height:1.85;margin:0}
+#v-about p+p{margin-top:14px}
+#v-about .ab-lead{color:var(--ink);font-size:18px;font-weight:500;margin:18px 0 14px}
+.ab-list>div+div{margin-top:36px}
+.ab-list h3{font-size:18px;line-height:1.55;margin:0 0 8px;color:var(--ink)}
+#v-about .ab-quote{color:var(--ink);font-size:clamp(21px,2.8vw,26px);font-weight:700;line-height:1.5;letter-spacing:-.02em;margin-bottom:16px}
 @media(max-width:760px){
- .ab-bg-hero{right:-280px;top:-20px;width:640px;max-width:none}
- .ab-hero{padding:96px 0 20px}
- .ab-sec{padding-top:120px}
- .ab-head{margin-bottom:36px}
- .ab-phil{grid-template-columns:minmax(0,1fr)}
- .ab-phil .ab-no{font-size:72px}
- .ab-phil p{font-size:17px;margin-left:22px}
- .ab-appr{grid-template-columns:minmax(0,1fr);gap:64px}
- .ab-bg-item{left:-30px;width:160px;height:160px}
- .ab-close{padding-top:140px}
- #v-about.ab{padding-bottom:120px;overflow:hidden}
+ #v-about.ab{padding-bottom:88px;overflow:hidden}
+ .ab-bg{right:-380px;width:700px}
+ .ab-top{padding-top:64px}
+ .ab-blk{padding-top:64px}
+ .ab-blk+.ab-blk{margin-top:64px}
+ .ab-list>div+div{margin-top:28px}
 }
