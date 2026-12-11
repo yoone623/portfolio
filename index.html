@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="UX/UI 디자이너 김윤혜의 포트폴리오">
+<meta property="og:title" content="김윤혜 포트폴리오">
+<meta property="og:description" content="UX/UI 디자이너 김윤혜의 포트폴리오">
+<meta property="og:type" content="website">
+<title>김윤혜 포트폴리오</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap w hd">
+  <a class="logo" href="#works">Yoonhye<sup>*</sup></a>
+  <nav class="gnb" aria-label="주 메뉴"><a href="#resume" data-nav="resume">Resume</a><a href="#works" data-nav="works">Works</a><a href="#about" data-nav="about">About</a></nav>
+</div></header>
+<main>
+<section class="view wrap" id="v-works">
+  <h1>Works</h1>
+  <p class="sub" style="margin-top:8px">서비스 전략부터 디자인까지, 리뉴얼·구축과 운영 프로젝트입니다.</p>
+  <div class="tabs" role="group" aria-label="프로젝트 구분">
+    <button type="button" data-f="all" aria-pressed="true">전체</button>
+    <button type="button" data-f="build" aria-pressed="false">리뉴얼 · 구축</button>
+    <button type="button" data-f="ops" aria-pressed="false">운영</button>
+  </div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="view wrap" id="v-resume">
+  <div class="hello"><h1>기획부터 디자인까지,<br>프로덕트를 설계하는 김윤혜입니다</h1>
+  <p class="sub" style="margin-top:14px">2015년 광고·브랜드 디자인으로 시작해 UI/UX 컨설팅과 프로덕트 설계를 거쳐, PM·PL로 서비스 전략부터 출시까지를 이끌고 있습니다. 10년 동안 웹·모바일·태블릿·TV를 오가며 사용자 경험을 설계해 왔습니다.</p>
+  <div class="stat" style="margin-top:14px"><span>이메일 <a href="mailto:yoonefactory@naver.com" style="color:var(--acc)">yoonefactory@naver.com</a></span><span><a href="https://www.linkedin.com/in/yoone-kim/" target="_blank" rel="noopener" style="color:var(--acc)">LinkedIn ↗</a></span></div></div>
+  <div class="ch"><div class="kick">How I Work</div><h2>프로덕트 디자이너로 일해온 방식</h2><p class="sub">각 역량을 가장 잘 보여주는 프로젝트를 함께 연결했습니다.</p><div class="jd">
+   <div><b>서비스 전략부터 디자인까지 전 과정 주도</b><p>컨설팅·제안부터 개발까지 총괄 PM으로 이끈 <a href="#samsung">삼성 커리어스</a>, 기획부터 설계까지 전담한 <a href="#ctkclip">CTKCLIP</a></p></div>
+   <div><b>사용자 여정과 서비스 플로우 설계</b><p>견적부터 결제까지 5단계로 짠 <a href="#ctkclip">CTKCLIP</a>의 MOQ1K 기능, 지원자 세 유형별 흐름의 <a href="#samsung">삼성</a>, 프로필 인증 플로우의 <a href="#tving">티빙</a></p></div>
+   <div><b>리서치와 인사이트로 하는 개선</b><p>내부 사용자 UX 리서치로 기능 위계를 다시 세운 <a href="#tmax">가이아 큐브</a>, 클라이언트 인터뷰로 디자인 방향을 바꾼 <a href="#samsung">삼성</a></p></div>
+   <div><b>브랜드와 UX를 아우르는 시각 언어</b><p>브랜드 디자인과 카피라이팅을 맡은 <a href="#emotion">이모션글로벌 리브랜딩</a>, 신뢰감 있는 기업 이미지로 다듬은 <a href="#samsung">삼성 커리어스</a></p></div>
+   <div><b>디자인 시스템 기반의 일관성</b><p>수십 개 컴포넌트를 하나의 가이드로 통합한 <a href="#tmax">가이아 큐브 디자인 시스템</a></p></div>
+   <div><b>멀티 디바이스 기획·디자인</b><p>웹·태블릿·모바일 앱·스마트 TV 가이드의 <a href="#tving">티빙</a>, PC·MO 운영의 <a href="#skrent">SK렌터카</a></p></div>
+   <div><b>PM / PO 역할과 빠른 실행</b><p>PM·PL·팀장으로 1~20인 프로젝트 리딩, 마케팅 요구를 바로 사이트에 반영한 <a href="#skrent">SK렌터카 운영</a></p></div>
+   <div><b>AI 서비스 경험 설계</b><p>은행 업무에 AI 에이전트를 들이는 우리은행 AX 플랫폼 UX 기획 (진행 중, 산출물 비공개)</p></div>
+   <div><b>도구</b><p>Claude<br>Figma (화면설계, 프로토타입, 디자인 시스템)<br>Adobe Illustrator · Photoshop · InDesign</p></div>
+  </div></div>
+  <div class="ch"><div class="kick">Careers</div><h2>경력</h2><ul class="rlist" id="careers"></ul></div>
+  <div class="ch"><div class="kick">Main Projects</div><h2>주요 프로젝트</h2><ul class="rlist" id="mainp"></ul></div>
+  <div class="ch"><div class="box"><div class="kick">Capability</div><ul style="margin:0"><li>PM / PL / 파트장 및 팀장 역임, 1~20인 규모 프로젝트 리딩</li><li>노코드 스튜디오 UI 설계 · GUI 디자인 총괄 팀장</li><li>대기업 채용 사이트 프로젝트 총괄 PM</li><li>OTT 플랫폼 리뉴얼 UI 기획 문서화</li><li>100인 기업 이너 브랜딩, 브랜드 마케팅 총괄</li></ul></div></div>
+</section>
+
+<section class="view wrap" id="v-about">
+  <div class="hello"><h1>함께 일하는 방식에 대하여</h1>
+  <p class="sub" style="margin-top:14px">프로젝트 결과물 뒤에 있는, 일을 대하는 태도와 기준을 정리했습니다.</p></div>
+  <div class="ch"><div class="box"><div class="kick">Philosophy of Work</div><h2 style="margin-bottom:14px">일의 철학</h2><ul style="margin:0"><li>사업과 사용자에 대한 이해를 바탕으로 서비스를 만듭니다.</li><li>협업하는 구성원과 끊임없이 연구하며 현실적인 아름다움을 추구합니다.</li><li>사람에 대한 관심과 연구로 더 좋은 사용성을 찾아냅니다.</li><li>한계를 두지 않고 더 좋은 서비스로 발전시킵니다.</li></ul></div></div>
+  <div class="ch"><div class="kick">Approach</div><h2>목적이 분명하고 손이 가는 사용성을 추구합니다</h2>
+    <div class="grid2"><div class="box"><h3>브랜딩 메시지가 담긴 디자인</h3><p>목적이 분명한 서비스는 고객의 머릿속에 오래 남고, 그 자체로 기업의 브랜딩이 됩니다. 디자인·마케팅·브랜딩·UI/UX 설계 경험으로 기업이 추구하는 방향과 메시지를 서비스에 담습니다.</p></div>
+    <div class="box"><h3>유연함에서 나오는 예리함</h3><p>좋은 사용성은 치열한 커뮤니케이션에서 나옵니다. 여러 구성원의 의견을 유연하게 받아들이고 끊임없이 다듬어 하나의 귀결점을 만듭니다.</p></div></div>
+  </div>
+  <div class="quote"><b>하루의 가장 오랜 시간을 보내는 사람들과 즐겁게 일합니다.</b><p class="sub" style="margin:0">팀원, 클라이언트, 사용자 모두의 목소리를 담아내는 일을 가장 중요하게 여깁니다. “만나길 잘했어”라는 이야기를 듣는 것이 저의 기쁨입니다.</p></div>
+</section>
+
+<section class="view wrap w" id="v-project"></section>
+
+<section class="view wrap w" id="v-moq1k">
+  <a class="back" href="#ctkclip">← CTKCLIP 플랫폼 고도화</a>
+  <div class="hero">
+    <div><div class="kick">CTKCLIP · 기획부터 설계까지 전담한 메뉴</div><h1>MOQ1K, 화장품 1,000개 소량생산을<br>온라인에서 끝내는 견적·주문 플로우</h1></div>
+    <p class="lead">소규모 브랜드가 오프라인 상담 없이, 사이트 안에서 견적 확인부터 계약·결제까지 진행하도록 설계했습니다. CTKCLIP 구축에서 가장 공들인 작업입니다.</p>
+    <dl class="facts"><div><dt>역할</dt><dd>기획 · 화면설계 전담</dd></div><div><dt>단계</dt><dd>5단계 · 화면 20여 종</dd></div><div><dt>사용자</dt><dd>사업자 고객 (B2B)</dd></div><div><dt>상태</dt><dd>설계 완료</dd></div></dl>
+  </div>
+  <div class="cta"><div><h3>테스트 사용해보기</h3><p>설계 화면을 바탕으로 핵심 플로우를 동작하는 화면으로 옮겼습니다.</p></div><a class="btn" href="#moq1k-demo">직접 눌러보기 →</a></div>
+  <div class="ch"><div class="txt"><div class="kick">Problem</div><h2>옵션마다 달라지는 단가, 상담에 기대던 계약</h2><p>화장품을 처음 만드는 브랜드에게 소량생산의 가장 큰 벽은 “그래서 얼마인지”를 끝까지 알 수 없다는 점이었습니다. 운영 쪽도 문의마다 같은 설명과 계산을 반복하고 있었습니다.</p></div>
+    <div class="grid2 vis"><div class="box"><h3>고객</h3><ul><li>용량·용기·인쇄·단상자마다 단가가 달라 총비용을 미리 알기 어려움</li><li>디자인 확정 → 인쇄 샘플 → 양산 순서를 모름</li><li>사업자 계약·결제가 상담에 의존</li></ul></div>
+    <div class="box"><h3>운영</h3><ul><li>견적 문의마다 같은 설명과 계산 반복</li><li>일회성 비용과 반복 비용 구분 안내 필요</li><li>계약서·배송지·결제 정보가 흩어져 관리</li></ul></div></div></div>
+  <div class="ch"><div class="txt"><div class="kick">Flow</div><h2>고르는 순서가 곧 만드는 순서가 되도록</h2><p>실제 생산 공정의 순서대로 선택지를 배치해, 옵션을 고르는 과정만으로 제작 흐름을 이해할 수 있게 했습니다.</p></div>
+    <div class="dg vis"><div class="ia ia5">
+      <div class="col"><div class="hd2"><b>1</b>용량 / 수량</div><div class="it">30·50ml, 1,000개 단위</div></div>
+      <div class="col"><div class="hd2"><b>2</b>용기 모양</div><div class="it">제형에 맞는 용기 후보</div></div>
+      <div class="col"><div class="hd2"><b>3</b>용기 컬러</div><div class="it">소재·치수 정보 함께</div></div>
+      <div class="col"><div class="hd2"><b>4</b>아트웍</div><div class="it">코팅 · 인쇄 · 단상자</div><div class="it">디자인 대행 여부</div></div>
+      <div class="col"><div class="hd2"><b>5</b>프로젝트 시작</div><div class="it">계약 / 배송지</div><div class="it">결제 / 주문</div></div>
+    </div></div></div>
+  <div class="ch"><div class="txt"><div class="kick">Solution</div><h2>설계 포인트</h2></div>
+    <div class="grid2 vis">
+      <div class="box"><h3>하단 고정 견적 바</h3><p>옵션을 고를 때마다 개당 단가와 총 예상비용이 바로 바뀌고, 펼치면 본품·인쇄 샘플비·소량 제조비가 나뉘어 보입니다.</p></div>
+      <div class="box"><h3>스텝 내비게이션</h3><p>하위 단계까지 보여주는 좌측 스텝, 저해상도에서는 1~2초 노출 후 숨는 플로팅 스텝 버튼으로 정의했습니다.</p></div>
+      <div class="box"><h3>비용 성격을 분리한 동의</h3><p>인쇄 샘플 제작비(최초 1회)와 소량 제조 비용(재주문 시 동일)을 필수 확인 항목으로 나눴습니다.</p></div>
+      <div class="box"><h3>아트웍 대행 분기</h3><p>대행 진행 여부에 따라 이후 절차가 갈리고, 진행 안내 팝업에서 두 경로를 한 번에 보여줍니다.</p></div>
+      <div class="box"><h3>전자 계약과 서명</h3><p>계약서를 끝까지 스크롤하고 서명(그리기·파일 업로드)을 마쳐야 다음 단계로 넘어갑니다.</p></div>
+      <div class="box"><h3>결제 분리</h3><p>인쇄 샘플은 카드, 완제품은 계좌 입금. 견적 유효기간 10영업일과 입금 확인 후 생산 시작을 안내합니다.</p></div>
+    </div></div>
+  <div class="ch"><div class="txt"><div class="kick">Screens</div><h2>설계 화면</h2><p>탭하면 원본 크기로 볼 수 있습니다.</p></div>
+    <div class="pair vis" id="moqshots"></div>
+    <p class="note">화면의 회사명·인명은 설계용 가상 데이터이며, 결제 계좌가 포함된 화면은 제외했습니다.</p></div>
+</section>
+
+<section class="view wrap w" id="v-moq1k-demo">
+  <a class="back" href="#moq1k">← MOQ1K 케이스</a>
+  <h1>테스트 사용해보기</h1>
+  <p class="sub" style="margin:8px 0 22px">옵션을 바꾸면 미리보기와 견적이 함께 바뀝니다. 실제 주문·결제는 일어나지 않습니다.</p>
+  <div class="demo" id="demo">
+    <div class="dm-top"><span>HOME › 소량 생산 견적 확인하기</span><span class="sp"></span><span>데모 · 실제 주문/결제 없음</span></div>
+    <div class="est" id="est"></div>
+    <div class="dm-body" id="dmBody"></div>
+    <div class="dm-bar"><div class="in">
+      <button class="tg" type="button" id="estTg" aria-expanded="false">견적내역 ▴</button>
+      <span class="tot" id="tot"></span><span class="sp"></span>
+      <span class="u">본품(개당)<b id="unit"></b></span>
+      <button class="nb pv-b" type="button" id="prev">이전</button>
+      <button class="nb nx" type="button" id="next">다음</button>
+    </div></div>
+    <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="pn" id="mpn"></div></div>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  
+  <p class="note">가격은 설계 산출물의 예시 금액을 바탕으로 한 데모 값입니다.</p>
+</section>
+</main>
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="이미지 크게 보기"><p id="lbxcap"></p><button type="button" id="lbxx" aria-label="닫기">✕</button><img id="lbximg" alt=""></div>
+<footer><div class="wrap w">© 김윤혜 · 일부 산출물은 보안상 재구성하거나 비공개 처리했습니다.</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
